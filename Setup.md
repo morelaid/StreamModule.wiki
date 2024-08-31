@@ -1,7 +1,7 @@
 # Installation
 
-1. download the plugin and add it to the “/plugins/” folder
-2. start the server. The plugin automatically generates a new folder with standard files in “/plugins/StreamingModule/”
+1. [Download the plugin](https://modrinth.com/plugin/streamingmodule) and add it to the “/plugins/” folder
+2. Start the server. The plugin automatically generates a new folder with standard files in “/plugins/StreamingModule/”
 
 # Setup
 1. Use the command “/sm streamer add [twitch channel name]”
