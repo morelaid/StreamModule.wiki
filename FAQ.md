@@ -1,1 +1,21 @@
-Welcome to the StreamModule wiki!
+# Can I use StreamingDrops and StreamingModule at the same time?
+In theory, these are different plug-ins, so this is technically possible. Nevertheless, I recommend using only one of the two versions at a time.
+
+# Is StreamingDrops still being developed further?
+No, because the development and support will be changed to StreamingModule. The reason for this is that many more functions are possible in the new plugin and support is easier for me.
+
+# Can I transfer the configuration files from StreamingDrops to StreamingModule?
+Honestly no. The structure has changed to make configuration easier and clearer. Some parts can be transferred with copy and paste, but not everything 1:1.
+
+# Do I need a database server for StreamingModule?
+No, StreamingModule has database support. If no database is available, a local database (file) is created and the data is stored in it.
+
+# Will StreamingModule be offered as a subscription model?
+A subscription model is not planned. A license model with additional functions is being considered. But this will follow at a later stage. Most people will still be able to use StreamingModule as a free version.
+
+# Will there be premium support?
+There will definitely be, because from my personal point of view my support is already at a high level. Of course, I always look at what I can improve, but in the end I want to treat everyone equally.
+
+# Are other platforms supported?
+For technical reasons, no other platforms can be supported. I do not have the necessary API access to be able to provide all functions on all platforms.
+I am currently not interested in differences within the platforms.
