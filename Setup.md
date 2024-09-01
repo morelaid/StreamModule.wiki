@@ -7,5 +7,5 @@
 1. Use the command “/sm streamer add [twitch channel name]”
 2. Use the command “/sm reload”
 3. Go live on Twitch and join the Minecraft server
-4. Execute the command “/twitch <twitch name>”  
+4. Execute the command “/twitch [twitch name]”  
 **ALL players must do this step onnce to connect to Twitch**
