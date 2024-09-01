@@ -1,1 +1,1 @@
-Download now: [StreamingModule](https://modrinth.com/plugin/streamingmodule)
+## Download now: [StreamingModule](https://modrinth.com/plugin/streamingmodule)
