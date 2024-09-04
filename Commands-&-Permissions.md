@@ -7,7 +7,8 @@
 | sm.admin.sendtwitch | /sendtwitch [streamer twitch] [message] | Send a message in twitch chat | OP |
 | sm.streamer.twitchsettings | /twitchsettings [option] [value] | Set streamer specific settings | OP |
 | sm.streamer.smviewers | /smviewers | Check the twitch viewers, which are connected with Minecraft and Twitch | OP |
-| sm.user.twitch | /smtwitch [twitch name] | Set / change your twitch connection | true |
+| sm.streamer.dropstest| /drops test | Manually triggers a drop for the streamer that uses this command - only for streamer (must be live) | OP |
 | sm.user.drops | /drops | Shows the total number of drops a player has received | true |
+| sm.user.twitch | /smtwitch [twitch name] | Set / change your twitch connection | true |
 | sm.user.online | /online | Shows a live with the current live streamers on this server | true |
 | sm.user.smoptions | /smoptions | Set player specific settings | true |
