@@ -5,6 +5,7 @@
 | sm.admin.smpublic | /smpublic [minecraft broadcast message] | Send a clean broadcast message with markdown features | OP |
 | sm.admin.smprivate | /smprivate [player] [message] | Send a clean private message to a player with markdown features | OP |
 | sm.admin.sendtwitch | /sendtwitch [streamer twitch] [message] | Send a message in twitch chat | OP |
+| sm.admin.livecheck | /sm livecheck | **PREMIUM VERSION** Checks the twitch live status manually| OP |
 | sm.streamer.twitchsettings | /twitchsettings [option] [value] | Set streamer specific settings | OP |
 | sm.streamer.smviewers | /smviewers | Check the twitch viewers, which are connected with Minecraft and Twitch | OP |
 | sm.streamer.dropstest| /drops test | Manually triggers a drop for the streamer that uses this command - only for streamer (must be live) | OP |
