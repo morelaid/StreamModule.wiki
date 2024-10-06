@@ -37,5 +37,25 @@ For example, drops can be deactivated in worlds with creative mode.
 All available drops can be defined as Minecraft commands here. Everything can be a drop for the viewers, as long as the command can be executed in the console.
 When executed, the commands are executed as “Console” so that the player does not need authorization for the command.
 Commands from external plugins can also be used.
-Each line is a single drop. If more than one command is to be executed per drop, several commands can be written one after the other. The individual commands are separated by a pipe and executed by the plugin one after the other.
+Each line is a single drop. If more than one command is to be executed per drop, several commands can be written one after the other. The individual commands are separated by a pipe and executed by the plugin one after the other.  
 [_For placeholders in the commands, take a look at the list of internal placeholders_](https://github.com/morelaid/StreamModule/wiki/Placeholders#internal-placeholders)
+  
+## SQLSettings
+### Enable
+If this option is active, a connection to the SQL database is established. The information that can be filled in below is used for this. If the option is set to “false”, a local database (SQLite) is created automatically. If you do not want to use a database, leave this option set to “false” and ignore the other options for the SQLSettings.
+  
+### Driver
+A JDBC driver can be specified in this option. If you want to connect to something other than a MySQL database, the setting is possible here. In most cases, no change is necessary.
+  
+### Server
+Enter the IP address of your SQL server here so that the plugin can connect to the server. Make sure that access to the database is allowed.
+  
+### Port
+  
+### Database
+ 
+### User
+  
+### Password
+  
+## twitchChatFormat
