@@ -1,6 +1,6 @@
 # Installation
 
-1. [Download the plugin](https://modrinth.com/plugin/streamingmodule) and add it to the “/plugins/” folder (or the Premium Version)
+1. [Download the plugin](https://www.spigotmc.org/resources/streamingmodule-free-spigot-bungeecord-support.119357/) and add it to the “/plugins/” folder ([or the Premium Version](https://www.spigotmc.org/resources/streamingmodule-premium.120029/))
 2. [Download PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and add it to the “/plugins/” folder
 3. Start the server. The plugin automatically generates a new folder with standard files in “/plugins/StreamingModule/”
 
@@ -9,3 +9,7 @@
 2. Go live on Twitch and join the Minecraft server
 3. Execute the command “/twitch [twitch name]”  
 **ALL players (streamer AND viewers) must do this step onnce to connect to Twitch**
+
+***
+_Hint: If you change the interval, please use the command “/sm reload force” (with force) to change the background processes to the new values as well._
+***
