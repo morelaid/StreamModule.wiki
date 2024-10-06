@@ -6,8 +6,6 @@ If this option is active, a message is sent to the player after joining the serv
 If no streamers are live, no message will be sent. The list can also be executed manually with the command “/online”.
   
 ## DropOptions
-Options are set here specifically for the drops. The setting is made in the sub-options
-  
 ### Interval
 The Interval option is specified in minutes. StreamingModule checks every X minutes whether viewers are allowed to receive drops on Twitch. The timer is a global timer and runs in the background.
 The command “/sm timer” can be used to check when the next drop will be issued.
