@@ -38,6 +38,4 @@ All available drops can be defined as Minecraft commands here. Everything can be
 When executed, the commands are executed as “Console” so that the player does not need authorization for the command.
 Commands from external plugins can also be used.
 Each line is a single drop. If more than one command is to be executed per drop, several commands can be written one after the other. The individual commands are separated by a pipe and executed by the plugin one after the other.
-> **Placeholder**
-> > %player% - _Replaces the Minecraft player name_
-> > %streamaer% - _Replaces the streamer (Twitch) name from_
+[_For placeholders in the commands, take a look at the list of internal placeholders_](https://github.com/morelaid/StreamModule/wiki/Placeholders#internal-placeholders)
