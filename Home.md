@@ -6,7 +6,7 @@ In doing so, StreamingModule will not be integrated into Twitch, but will enable
 Moreover, streamers are rewarded with new viewers and an ever-growing community. Along the way, the streamer advertises the server they are playing on, bringing new players to the server.
 
 ### [Download Free](https://modrinth.com/plugin/streamingmodule)
-### [Download Premium - comming soon](https://modrinth.com/plugin/streamingmodule)
+### [Download Premium (5€)](https://www.spigotmc.org/resources/streamingmodule-premium.120029/)
   
   
   
