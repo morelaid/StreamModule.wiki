@@ -1,6 +1,4 @@
 # Settings
-The options are explained in this section. Some options are marked as “Premium” and are only included in the Premium plugin.
-
 ## Debug
 This function is used to display further messages in the console. This is required in certain support cases. There is corresponding information from Support to activate this. Activation without a reason only leads to further messages in the console or the log, so that the functions continue to be executed and no special functions are activated as a result (only information messages for support).
   
