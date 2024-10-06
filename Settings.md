@@ -58,4 +58,4 @@ Enter the IP address of your SQL server here so that the plugin can connect to t
   
 ### Password
   
-## twitchChatFormat
+## TwitchChatFormat
