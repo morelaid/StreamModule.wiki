@@ -16,36 +16,4 @@ This is a block for a streamer. The streamer can be recognized by the “Name”
   
 To add multiple Twitch Rewards (different ones), the following block must be copied. Please pay attention to the indentation so that the YAML file can still be recognized correctly.
 The number of rewards is not limited by StreamingModule.
-  
-`    - rewardTitle: "your reward title"
-      commands:
-      - "smpublic This is a public broadcast as example"`
-  
-This area would look as follows in the file:
-`- name: "StreamingDrops"
-  settings:
-    streamerOptions:
-      botCommandEnabled: true
-      mcChatMessageEnabled: true
-      dropFromOwnStream: true
-      commandFilter: false
-    twitchRewards:
-    - rewardTitle: "first reward"
-      commands:
-      - "smpublic This is a public broadcast as example for button 1"
-      - "smpublic This is a second public broadcast message for button 1"
-    - rewardTitle: "second reward"
-      commands:
-      - "smpublic This is a public broadcast as example for button 2"
-      watchTimeOption:
-        enabled: false
-        combineTime: true
-        watchTimeMinutes: 1
-        numberOfUses: 1
-  streamerDrops_Premium:
-    enable: false
-    drops:
-    - "give %player% diamond 5 | smprivate %player% You got &65&f diamonds for watching\
-      \ %streamer% on twitch! | sendtwitch %streamer% @%twitchuser%  got 5 diamonds!"
-  globalStreamerTag:
-    globalStreamerTag_Premium: "StreamingModule"`
+![](https://cdn.modrinth.com/data/wcEr9uL1/images/5bcd2b5e9841abb36749f327598a4d6dd9e4cf1a.png)
