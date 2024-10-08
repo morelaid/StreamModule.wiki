@@ -7,29 +7,7 @@ The following explains how to set up Twitch Rewards. These are the actions offer
 ### Twitch Rewards - Setup
 The setup is set up via the “streamer.yml” file. If the streamer is not available, please refer to the first setup steps to add a streamer to your server.  
 streamer.yml:
-`- name: "StreamingDrops"
-  settings:
-    streamerOptions:
-      botCommandEnabled: true
-      mcChatMessageEnabled: true
-      dropFromOwnStream: true
-      commandFilter: false
-    twitchRewards:
-    - rewardTitle: "your reward title"
-      commands:
-      - "smpublic This is a public broadcast as example"
-      watchTimeOption:
-        enabled: false
-        combineTime: true
-        watchTimeMinutes: 1
-        numberOfUses: 1
-  streamerDrops_Premium:
-    enable: false
-    drops:
-    - "give %player% diamond 5 | smprivate %player% You got &65&f diamonds for watching\
-      \ %streamer% on twitch! | sendtwitch %streamer% @%twitchuser%  got 5 diamonds!"
-  globalStreamerTag:
-    globalStreamerTag_Premium: "StreamingModule"`
+![](https://cdn.modrinth.com/data/wcEr9uL1/images/ef4eaf1d5c169e6ac556ca0af9079038c6a619af.png)
 This is a block for a streamer. The streamer can be recognized by the “Name” field. Twitch Rewards can be set up for each streamer:
 1. Add a new Twitch Reward on the twitch.tv platform in the corresponding Twitch channel. The name of the reward should be memorized. The required points can be set and changed here. If the name is changed, this must be transferred in the config file. If the points, the description or the icon are changed, no changes need to be made in the StreamingModule config.
 2. In the “streamer.yml” file, go to the appropriate place for the streamer and change the “RewardTitle” field under the “TwitchRewards” list. In the default configuration it says “your reward title”. Change this text to the exact text that you have specified as the name for your button on Twitch.
