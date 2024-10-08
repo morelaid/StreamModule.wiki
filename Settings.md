@@ -1,7 +1,7 @@
 ## Debug
 This function is used to display further messages in the console. This is required in certain support cases. There is corresponding information from Support to activate this. Activation without a reason only leads to further messages in the console or the log, so that the functions continue to be executed and no special functions are activated as a result (only information messages for support).
   
-## SendStreamerListOnJoin
+## StreamerListOnJoin
 If this option is active, a message is sent to the player after joining the server to show which streamers are currently live.
 If no streamers are live, no message will be sent. The list can also be executed manually with the command “/online”.
   
@@ -51,11 +51,47 @@ A JDBC driver can be specified in this option. If you want to connect to somethi
 Enter the IP address of your SQL server here so that the plugin can connect to the server. Make sure that access to the database is allowed.
   
 ### Port
+Enter the port of your SQL server here so that the plugin can connect to the server. Make sure that access to the database is allowed.
   
 ### Database
+Enter the database name of the SQL database here. The database must already exist or be created manually. The tables are created automatically by the plugin.
  
 ### User
+Enter the user name for the SQL connection to be used here. The user requires authorizations on the database to be able to create new tables.
   
 ### Password
+Enter the password for the user here so that the plugin has the authorization to read and write data on the SQL server.
   
 ## TwitchChatFormat
+Enter the chat format for Minecraft here, as the Twitch messages from the Twitch chat in Minecraft (only visible to the streamers) should look like. Colorcodes or Markdown can be used.
+  
+## WatchTime
+### Enabled
+Activate or deactivate the viewer times function. If this function is active, the plugin remembers how long a viewer was in the stream. The times are added together so that a total time is always available.
+  
+### Interval
+The interval is specified in minutes. After X minutes (X = the number entered), the plugin checks whether the viewer is still in the chat and adds X minutes to the viewer's existing time. The viewer does not need to be connected to the Minecraft server for this.
+  
+## Placeholder
+### LiveTag
+The LiveTag is filled via the PlaceholderAPI. If a streamer is live, the placeholder is returned with the value specified here. If the player is offline, “” (empty) is returned. For exceptions, see “OfflineTag”.
+  
+### OfflineTag
+The offline tag is filled in when a streamer is not online. This placeholder is not used for general placeholders, but only if a special streamer has been defined. This makes it possible to control empty placeholders and filled placeholders. See the list of placeholders.
+  
+## Discord
+### Enable
+If the Discord function is activated and the “WebhookUrl” field is filled in correctly, a Discord message is generated (live message). Only live messages are sent for streamers where drops can be collected.
+If general live messages are to be sent in Discord, one of the many external Discord bots can be used for this.
+  
+### WebhookUrl
+The WebhookUrl can be copied from the Discord channel and is used to send the Discord message in the correct channel. A configuration of the texts is possible via the “messages.yml” setup.
+  
+### Username
+Here you can define the name in which the bot should send the message. This is displayed as the sent user in the Discord.
+  
+### AvatarUrl_Premium
+**Only Premium** - Here you can enter a url to a picture for the avatar picture of the user in the Discord who sends the live messages. Enter a direct url to the picture.
+  
+  
+
