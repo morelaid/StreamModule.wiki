@@ -56,8 +56,8 @@ This area would look as follows in the file:
       commands:
       - "smpublic This is a public broadcast as example for button 1"
       - "smpublic This is a second public broadcast message for button 1"
-    - **rewardTitle: "second reward"**
-      **commands:**
+    - rewardTitle: "second reward"
+      commands:
       - "smpublic This is a public broadcast as example for button 2"
       watchTimeOption:
         enabled: false
