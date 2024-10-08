@@ -11,5 +11,5 @@
 **ALL players (streamer AND viewers) must do this step onnce to connect to Twitch**
 
 ***
-_Hint: If you change the interval, please use the command “/sm reload force” (with force) to change the background processes to the new values as well._
+_Hint: If you change the interval, please use the command “**/sm reload force**” (with force) to change the background processes to the new values as well._
 ***
