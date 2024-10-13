@@ -11,9 +11,5 @@
 **ALL players (streamer AND viewers) must do this step once to connect to Twitch**
   
 ### Good to know
+* If you change the interval, please use the command “**/sm reload force**” (with force) to change the background processes to the new values as well.
 *  The streamer must be listed under "/online" to give drops. The live status will be updated **every 5 minutes** (fix value). Only in the **premium version**, you can use "/sm livecheck" to update the live status directly.
-
-
-***
-_Hint: If you change the interval, please use the command “**/sm reload force**” (with force) to change the background processes to the new values as well._
-***
