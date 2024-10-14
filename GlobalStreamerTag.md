@@ -12,7 +12,7 @@ With the tag, it is sufficient just to be live.
 
 **Example:**
 ![GlobalStreamerTag example](https://cdn.modrinth.com/data/wcEr9uL1/images/2b986419617c785a6b5611ab33ec99c773a91f2e.png)
-![twitch.tv/Quimbly3](https://www.twitch.tv/quimbly3)
+[twitch.tv/Quimbly3](https://www.twitch.tv/quimbly3)
 
   
 _The premium version allows you to define your own tags per streamer._
