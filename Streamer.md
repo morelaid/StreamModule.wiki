@@ -48,7 +48,7 @@ You can find out more about the GlobalStreamerTag here (comming soon).
 This area is only included in the Premium version. Special drops for a streamer can be defined here if there are to be different drops between the streamers.
   
 ### Enable
-This option can be used to activate and deactivate the streamer-specific drops. When activated, one or more drops are only selected for this streamer from the list of drops specified here.
+This option can be used to activate and deactivate the streamer-specific drops. When activated, one or more drops are only selected for this streamer from the list of drops specified [here](https://github.com/morelaid/StreamModule/wiki/GlobalStreamerTag#globalstreamertag).
   
 ### Drops
 One or more commands can be specified here which are to be set up as specific drops for this streamer. Anything can be a drop, as long as the command can be executed in the console.
