@@ -93,5 +93,7 @@ Here you can define the name in which the bot should send the message. This is d
 ### AvatarUrl_Premium
 **Only Premium** - Here you can enter a url to a picture for the avatar picture of the user in the Discord who sends the live messages. Enter a direct url to the picture.
   
+## BlacklistTwitchChannel
+If twitch usernames are added to the blacklist here, players cannot link to these Twitch accounts. They will then receive a message that there is already a link to this account. As an admin, these Twitch channels can still be assigned to Minecraft players. So that this only counts for the “/twitch [twitch username]” area.
   
 
