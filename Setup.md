@@ -1,8 +1,9 @@
 # Installation
 
 1. [Download the plugin](https://www.spigotmc.org/resources/streamingmodule-free-spigot-bungeecord-support.119357/) and add it to the “/plugins/” folder ([or the Premium Version](https://www.spigotmc.org/resources/streamingmodule-premium.120029/))
-2. > **Optional:** [Download PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and add it to the “/plugins/” folder
-3. Start the server. The plugin automatically generates a new folder with standard files in “/plugins/StreamingModule/”
+2. Downlaod [SMLib](https://www.spigotmc.org/resources/smlib-used-for-streamingmodule.120579/) and add this to the "/plugins/" folder
+3. > **Optional:** [Download PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and add it to the “/plugins/” folder
+4. Start the server. The plugin automatically generates a new folder with standard files in “/plugins/StreamingModule/”
 
 # Setup
 1. Use the command “/sm streamer add [twitch channel name]”
