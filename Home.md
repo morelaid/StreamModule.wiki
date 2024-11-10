@@ -17,7 +17,7 @@ In the support area I can offer **German **and **English**. Other languages are 
   
 ### How to get fast support?
 
-**1.** Enter the command "/sd report". This creates a file with the name "report.zip" and all important files for a fast support. The file will be send to the support team (automatically).  
+**1.** Enter the command "/sm report". This creates a file with the name "report.zip" and all important files for a fast support. The file will be send to the support team (automatically).  
 **2.** Join the [Discord Server](https://discord.gg/5zuC36R) and give a short description of your problem.    
 **3.** Done :)  
 
