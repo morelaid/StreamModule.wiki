@@ -4,7 +4,7 @@ All placeholders must be written in lower case, otherwise they cannot be recogni
 ## PlaceholderAPI
 |Placeholder from PAPI   |  Description |
 |---|---|
-| %sm_nextdropt%  | Shows the value in how many minutes the next automatic drop is triggered (Example: **56**). The value is always in **minutes** | 
+| %sm_nextdrop%  | Shows the value in how many minutes the next automatic drop is triggered (Example: **56**). The value is always in **minutes** | 
 | %sm_twitch%  | Shows the connected Twitch Channel to which the player is connected.  |
 | %sm_dropsamount%  | Shows how many different drops this player has already received from all supported streamers.  |
 | %sm_livetag%  | Shows a Live Tag if the streamer is currently live. The check takes place **every 5 minutes**. Only players/streamers that are entered **as streamers** in the "settings.yml" file will be considered.  |
