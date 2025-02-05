@@ -11,6 +11,18 @@
 3. Execute the command “/twitch [your twitch name]”  
 **ALL players (streamer AND viewers) must do this step once to connect to Twitch**
   
+
+# Enable Twitch Chatbot Messages
+To activate the chatbot messages in the Twitch chat, the streamer must enable this. This can be done as follows:
+
+1. the streamer must have been added as a streamer on the server
+2. now the streamer must go to the Minecraft server and enter the command “/chatbot”. This will open a menu with a “ModuleKey” (this can be shown in the stream without any problems. Nobody except the streamer can do anything with it). The ModuleKey consists of a question mark and a short number (typically 3-4 numbers).
+3. the streamer must enter the ModuleKey (e.g.: ?1234) in HIS Twitch chat
+4. if this has worked successfully, the bot responds with a message. If you enter the command again, you can see the status (activated or deactivated).
+
+These steps only need to be done once by the streamer, unless the Twitch link between Twitch and Minecraft is changed.
+  
+  
 ### Good to know
 * If you change the interval, please use the command “**/sm reload force**” (with force) to change the background processes to the new values as well.
 *  The streamer must be listed under "/online" to give drops. The live status will be updated **every 5 minutes** (fix value). Only in the **premium version**, you can use "/sm livecheck" to update the live status directly.
