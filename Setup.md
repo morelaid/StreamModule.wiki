@@ -22,6 +22,7 @@ To activate the chatbot messages in the Twitch chat, the streamer must enable th
 
 These steps only need to be done once by the streamer, unless the Twitch link between Twitch and Minecraft is changed.
   
+![Example for ModuleKey ](https://cdn.modrinth.com/data/wcEr9uL1/images/31cb291a781f1cdea5b01f0105843c8af57113e7.png)
   
 ### Good to know
 * If you change the interval, please use the command “**/sm reload force**” (with force) to change the background processes to the new values as well.
