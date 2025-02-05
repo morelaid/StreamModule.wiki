@@ -13,12 +13,12 @@
   
 
 ## Enable Twitch Chatbot Messages
-To activate the chatbot messages in the Twitch chat, the streamer must enable this. This can be done as follows:
+To activate the chatbot messages in the Twitch chat, the streamer must enable this. This can be done as follows (does not have to be live on twitch):
 
-1. the streamer must have been added as a streamer on the server
-2. now the streamer must go to the Minecraft server and enter the command “/chatbot”. This will open a menu with a “ModuleKey” (this can be shown in the stream without any problems. Nobody except the streamer can do anything with it). The ModuleKey consists of a question mark and a short number (typically 3-4 numbers).
-3. the streamer must enter the ModuleKey (e.g.: ?1234) in HIS Twitch chat
-4. if this has worked successfully, the bot responds with a message. If you enter the command again, you can see the status (activated or deactivated).
+1. The streamer must have been added as a streamer on the server
+2. Now the streamer must go to the Minecraft server and enter the command “/chatbot”. This will open a menu with a “ModuleKey” (this can be shown in the stream without any problems. Nobody except the streamer can do anything with it). The ModuleKey consists of a question mark and a short number (typically 3-4 numbers).
+3. The streamer must enter the ModuleKey (e.g.: ?1234) in HIS Twitch chat
+4. If this has worked successfully, the bot responds with a message. If you enter the command again, you can see the status (activated or deactivated).
 
 These steps only need to be done once by the streamer, unless the Twitch link between Twitch and Minecraft is changed.
   
