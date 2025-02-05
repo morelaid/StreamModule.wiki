@@ -12,7 +12,7 @@
 **ALL players (streamer AND viewers) must do this step once to connect to Twitch**
   
 
-# Enable Twitch Chatbot Messages
+## Enable Twitch Chatbot Messages
 To activate the chatbot messages in the Twitch chat, the streamer must enable this. This can be done as follows:
 
 1. the streamer must have been added as a streamer on the server
