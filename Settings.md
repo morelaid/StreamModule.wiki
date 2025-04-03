@@ -40,10 +40,7 @@ Each line is a single drop. If more than one command is to be executed per drop,
 ## SQLSettings
 ### Enable
 If this option is active, a connection to the SQL database is established. The information that can be filled in below is used for this. If the option is set to “false”, a local database (SQLite) is created automatically. If you do not want to use a database, leave this option set to “false” and ignore the other options for the SQLSettings.
-  
-### Driver
-A JDBC driver can be specified in this option. If you want to connect to something other than a MySQL database, the setting is possible here. In most cases, no change is necessary.
-  
+    
 ### Server
 Enter the IP address of your SQL server here so that the plugin can connect to the server. Make sure that access to the database is allowed.
   
