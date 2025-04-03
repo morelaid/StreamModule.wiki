@@ -16,6 +16,9 @@ This setting allows or disables whether the streamer may / can receive Twitch dr
 ### CommanFilter
 This setting allows or disables whether the chat commands should be displayed in the Minecraft chat (this only has an effect if the Twitch chat is displayed in Minecraft for the streamer). If this is activated, Twitch messages such as “!example” are not transmitted in the Minecraft chat.
   
+### UseChatColor:
+This option activates or deactivates whether Minecraft Color codes from the Twitch chat should be transferred to Minecraft. If this option is activated, colors used in the Twitch chat will be displayed in Minecraft.
+  
 ## TwitchRewards
 With Twitch Rewards, you can set up Twitch channel points and use them to carry out actions. Any action that can be executed with a command in the console can be performed (including external commands from other plugins).
   
