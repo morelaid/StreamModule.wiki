@@ -1,6 +1,3 @@
-# Can I use StreamingDrops and StreamingModule at the same time?
-In theory, these are different plug-ins, so this is technically possible. Nevertheless, I recommend using only one of the two versions at a time.
-
 # Is StreamingDrops still being developed further?
 No, because the development and support will be changed to StreamingModule. The reason for this is that many more functions are possible in the new plugin and support is easier for me.
 
