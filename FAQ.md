@@ -11,11 +11,13 @@ Honestly no. The structure has changed to make configuration easier and clearer.
 No, StreamingModule has database support. If no database is available, a local database (file) is created and the data is stored in it.
 
 # Will StreamingModule be offered as a subscription model?
-A subscription model is not planned. A license model with additional functions is being considered. But this will follow at a later stage. Most people will still be able to use StreamingModule as a free version.
-
+A subscription model is not planned. There is a premium version with additional functions. This can be used at any time with the configuration of the standard version. The premium version extends the configurations and functions. Everything from the freemium version is also included in the premium version. Both versions will continue to be updated.
+  
 # Will there be premium support?
 There will definitely be, because from my personal point of view my support is already at a high level. Of course, I always look at what I can improve, but in the end I want to treat everyone equally.
 
 # Are other platforms supported?
 For technical reasons, no other platforms can be supported. I do not have the necessary API access to be able to provide all functions on all platforms.
 I am currently not interested in differences within the platforms.
+
+**Last check: Q2 / 2025**
