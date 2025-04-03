@@ -120,5 +120,5 @@ Activates the availability of extra proxy commands. If the option is deactivated
   
 ### ProxyCommandSufix
 Here you can specify what comes after the command. The command “/sm reload” would become “/smp reload” if “p” is set.
-**Structure:** 
+**Structure:**  
 [Base command] + [proxyCommandSufix] = new proxy command
