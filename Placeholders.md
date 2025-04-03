@@ -10,6 +10,7 @@ All placeholders must be written in lower case, otherwise they cannot be recogni
 | %sm_livetag%  | Shows a Live Tag if the streamer is currently live. The check takes place **every 5 minutes**. Only players/streamers that are entered **as streamers** in the "settings.yml" file will be considered.  |
 | %sm_livetag_[twitch channel name]%  | Shows a Live Tag if the streamer is currently live. The check takes place **every 5 minutes**. Only players/streamers that are entered **as streamers** in the "settings.yml" file will be considered. If the streamer is offflie, the "OfflineTag" will be shown.  Example: **%sm_streamerlivetag_morelaid%** for the Streamer "**Morelaid**"|
 | %sm_senddrops%  | Shows the number of all drops already distributed to players (total)  |
+| %sm_senddrops_[twitch channel name]%  | Shows the number of all drops already distributed to this players  |
 | %sm_streamerstatus%  | Shows live, offline tag or empty for non streamers  |
 | %sm_generaldrops%  |  Shows the number of possible drops in the "Drops" list |
   
@@ -30,4 +31,6 @@ All placeholders must be written in lower case, otherwise they cannot be recogni
 | %redeemer% | Twitch user, who used a twitch reward button |
 | %redeemerplayer% | Minecraft Player name of the Twitch user, who used a twitch reward button |
 | %twitchmessage% | The twitch message, which was entered after using a twitch rewards button with text input |
+| %modulekey% | This is a randomly generated key which is used by the bot to activate Twitch chat messages. |
+| %modulekeystatus% | This shows the status of whether the Twitch chat bot is allowed to write messages in the Twitch chat |
 
