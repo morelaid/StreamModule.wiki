@@ -37,6 +37,9 @@ Commands from external plugins can also be used.
 Each line is a single drop. If more than one command is to be executed per drop, several commands can be written one after the other. The individual commands are separated by a pipe and executed by the plugin one after the other.  
 [_For placeholders in the commands, take a look at the list of internal placeholders_](https://github.com/morelaid/StreamModule/wiki/Placeholders#internal-placeholders)
   
+## AlwaysCommands
+If the alwaysCommands are activated, the commands from the list are executed once per streamer (regardless of the number of viewer rewards). This can be used to ensure that many viewers receive a reward, but only one general message is sent for the reward distribution.
+  
 ## SQLSettings
 ### Enable
 If this option is active, a connection to the SQL database is established. The information that can be filled in below is used for this. If the option is set to “false”, a local database (SQLite) is created automatically. If you do not want to use a database, leave this option set to “false” and ignore the other options for the SQLSettings.
