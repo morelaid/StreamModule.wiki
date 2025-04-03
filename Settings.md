@@ -1,9 +1,6 @@
 ## Debug
 This function is used to display further messages in the console. This is required in certain support cases. There is corresponding information from Support to activate this. Activation without a reason only leads to further messages in the console or the log, so that the functions continue to be executed and no special functions are activated as a result (only information messages for support).
   
-## StreamerListOnJoin
-If this option is active, a message is sent to the player after joining the server to show which streamers are currently live.
-If no streamers are live, no message will be sent. The list can also be executed manually with the command “/online”.
   
 ## DropOptions
 ### Interval
@@ -93,7 +90,34 @@ Here you can define the name in which the bot should send the message. This is d
 ### AvatarUrl_Premium
 **Only Premium** - Here you can enter a url to a picture for the avatar picture of the user in the Discord who sends the live messages. Enter a direct url to the picture.
   
+  
+## StreamerListOnJoin
+If this option is active, a message is sent to the player after joining the server to show which streamers are currently live.
+If no streamers are live, no message will be sent. The list can also be executed manually with the command “/online”.
+  
+  
 ## BlacklistTwitchChannel
 If twitch usernames are added to the blacklist here, players cannot link to these Twitch accounts. They will then receive a message that there is already a link to this account. As an admin, these Twitch channels can still be assigned to Minecraft players. So that this only counts for the “/twitch [twitch username]” area.
   
+  
+## OnlineStreamerFormat
+The online streamer format will be used for "StreamerListOnJoin" and the commmand "/online". It defines the format style of the single streamer line for the user.
+  
+  
+## ProxySettings
+StreamingModule supports proxy software servers and can be installed on the proxy server. The commands are transferred to the sub-server. This setup is not necessary as it already works in the standard configuration.
 
+This option can be used if StreamingModule is installed on a proxy server **AND** on one or more sub-servers. _Installation on the sub-servers is only necessary if different configurations are to be set up for the proxy server._
+
+This allows a distinction to be made as to whether the command should only work on the sub-server or across the entire network.
+_The following settings will only be necessary for this special requirement_
+  
+**If one of the following options is changed, the entire server must be restarted for the changes to take effect.**
+**A “/sm reload (force)” is NOT sufficient for this!**
+
+### EnableProxyCommands
+Activates the availability of extra proxy commands. If the option is deactivated, the normal commands must be used. This is only activated on the proxy server. This option should be deactivated or ignored on the sub-servers.
+  
+### ProxyCommandSufix
+Here you can specify what comes after the command. The command “/sm reload” would become “/smp reload” if “p” is set.
+Structure: [Base command] + Sufix = proxy command
