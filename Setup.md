@@ -7,8 +7,9 @@
 
 # Setup
 1. Use the command “/sm streamer add [twitch channel name]”
-2. Go live on Twitch and join the Minecraft server
-3. Execute the command “/twitch [your twitch name]”  
+2. The twitch bot must be moderator of the twitch channel (in twitch chat: "/mod StreamingModule). This must be done by the streamer
+3. Go live on Twitch and join the Minecraft server
+4. Execute the command “/twitch [your twitch name]”  
 **ALL players (streamer AND viewers) must do this step once to connect to Twitch**
   
 
