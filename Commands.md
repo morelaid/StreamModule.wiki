@@ -1,6 +1,4 @@
-# Commands
-
-This list contains all commands with a short explanation.
+# Content table
 
 ## Admin Commands
 
