@@ -1,0 +1,7 @@
+# Commands
+
+This list contains all commands with a short explanation.
+
+## Admin Commands
+
+<table><tbody><tr><td>Command</td><td>Description</td><td>Permission</td><td>Default permission</td><td>Version</td></tr><tr><td>/sm</td><td>This is the main admin command for "StreamingModule</td><td>sm.admin.*</td><td>OP</td><td>Free &amp; Premium</td></tr><tr><td>/sm reload</td><td>Reloads the plugins configuration files. Please do not use just "/reload". This can break the plugin</td><td>sm.admin.reload</td><td>OP</td><td>Free &amp; Premium</td></tr><tr><td>/sm reload force</td><td>Reloads the plugin configuration files with resetting the global timer. Use this if you change the "interval" in the settings file</td><td>sm.admin.reload</td><td>OP</td><td>Free &amp; Premium</td></tr><tr><td>/sm streamer add &lt;twitch name&gt;</td><td>Add a new streamer to your server. Use only the twitch name as parameter</td><td>sm.admin.streameradd</td><td>OP</td><td>Free &amp; Premium</td></tr><tr><td>/sm streamer remove &lt;twitch name&gt;</td><td>Remove an existing streamer from your server. Use only the twitch name as parameter</td><td>sm.admin.streamerremove</td><td>OP</td><td>Free &amp; Premium</td></tr><tr><td>/sm streamer list</td><td>Shows all streamers of the server (twitch names)</td><td>sm.admin.streamerlist</td><td>OP</td><td>Free &amp; Premium</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
