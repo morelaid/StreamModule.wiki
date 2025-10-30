@@ -6,7 +6,7 @@ This function is used to display further messages in the console. This is requir
 
 ### Interval
 
-The Interval option is specified in minutes.StreamingModule checks every X minutes whether viewers are allowed to receive drops on Twitch. The timer is a global timer and runs in the background.  
+The Interval option is specified in minutes. StreamingModule checks every X minutes whether viewers are allowed to receive drops on Twitch. The timer is a global timer and runs in the background.  
 The command “/sm timer” can be used to check when the next drop will be issued.
 
 ### DropChance
@@ -42,7 +42,7 @@ For example, drops can be deactivated in worlds with creative mode.
 ## Drops
 
 All available drops can be defined as Minecraft commands here. Everything can be a drop for the viewers, as long as the command can be executed in the console.  
-When executed, the commands are executed as “Console” so that the player does not need authorization for the command.  
+When executed, the commands are executed as “Console” so that the player does not need permission for the command.  
 Commands from external plugins can also be used.  
 Each line is a single drop. If more than one command is to be executed per drop, several commands can be written one after the other. The individual commands are separated by a pipe and executed by the plugin one after the other.  
 [_For placeholders in the commands, take a look at the list of internal placeholders_](https://github.com/morelaid/StreamModule/wiki/Placeholders#internal-placeholders)
