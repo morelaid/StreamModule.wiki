@@ -1,5 +1,3 @@
-# Content table
-
 ## Admin Commands
 
 ### Coammdn: /sm
