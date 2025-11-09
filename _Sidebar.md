@@ -1,12 +1,10 @@
-# 📚 Menu
+# 🏠 Introduction
+### [Introduction](https://github.com/morelaid/StreamModule/wiki#what-is-streamingmodule)
+### [Feature Overview](Feature-Overview)
+### [Commands & Permissions](Commands-&-Permissions)
   
-## 🏠 Introduction
-- [Introduction](https://github.com/morelaid/StreamModule/wiki#what-is-streamingmodule)
-- [Feature Overview](Feature-Overview)
-- [Commands & Permissions](Commands-&-Permissions)
-  
-## 🛠️ Setup
-- [Getting started / Installation](Setup)
+# 🛠️ Setup
+### [Getting started / Installation](Setup)
 - [Placeholders](https://github.com/morelaid/StreamModule/wiki/Placeholders#placeholderapi)
 - [GlobalStreamerTag](GlobalStreamerTag)
 - [Twitch Rewards](https://github.com/morelaid/StreamModule/wiki/Twitch-Integration#twitch-rewards)
