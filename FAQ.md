@@ -17,4 +17,4 @@ There will definitely be, because from my personal point of view my support is a
 For technical reasons, no other platforms can be supported. I do not have the necessary API access to be able to provide all functions on all platforms.
 I am currently not interested in differences within the platforms.
 
-**Last check: Q2 / 2025**
+**Last check: Q4 / 2025**
