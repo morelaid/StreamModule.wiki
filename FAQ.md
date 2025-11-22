@@ -13,8 +13,15 @@ A subscription model is not planned. There is a premium version with additional 
 # Will there be premium support?
 There will definitely be, because from my personal point of view my support is already at a high level. Of course, I always look at what I can improve, but in the end I want to treat everyone equally.
 
-# Are other platforms supported?
-For technical reasons, no other platforms can be supported. I do not have the necessary API access to be able to provide all functions on all platforms.
-I am currently not interested in differences within the platforms.
+# Are other platforms supported besides Twitch?
+Currently, only Twitch can be supported as a platform. Among other things, this has technical reasons, because Twitch is currently the only platform that allows full access to the current viewers. Unfortunately, other platforms do not yet allow this in their API or only show selected viewers. This would have the consequence that a drop on other platforms can no longer be distributed fairly, since it cannot be ensured that all viewers are recognized by the plugin.
+
+Currently recognized platforms:
+
+YouTube (Gaming) - Not a complete viewer list
+Mixer - No longer available as plafform
+Trovo - No complete API available
+DLive - Not a complete viewer list
+Kick - No complete API available
 
 **Last check: Q4 / 2025**
