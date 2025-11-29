@@ -33,4 +33,5 @@ All placeholders must be written in lower case, otherwise they cannot be recogni
 | %twitchmessage% | The twitch message, which was entered after using a twitch rewards button with text input |
 | %modulekey% | This is a randomly generated key which is used by the bot to activate Twitch chat messages. |
 | %modulekeystatus% | This shows the status of whether the Twitch chat bot is allowed to write messages in the Twitch chat |
+| %tier% | PREMIUM only: This contains the number for bits, sub (months), raid (amount) |
 
